@@ -1,0 +1,82 @@
+{
+  "siteUrl": "https://example.com",
+  "posts": [
+    {
+      "slug": "aeo-geo-guide",
+      "title": "What Is AEO and GEO? A Plain-English Guide to AI Search Visibility",
+      "category": "AI Search",
+      "icon": "globe",
+      "date": "2026-12-15",
+      "excerpt": "People now get answers from AI Overviews, ChatGPT and Gemini before they ever click a link. Here is what AEO and GEO mean and where to start.",
+      "status": "published",
+      "body": "People increasingly get answers from AI Overviews, ChatGPT and Gemini before they click a single link. That is why two newer terms matter alongside classic SEO.\n\n**AEO (Answer Engine Optimization)** means structuring your content so search engines and assistants can lift a direct answer from it, such as featured snippets and voice answers.\n\n**GEO (Generative Engine Optimization)** means making your brand and pages more likely to be used and cited when AI tools write an answer.\n\n## Where to start\n\n- Use clear question-style headings and answer them in the first sentence or two.\n- Keep your business name, services and contact details consistent everywhere.\n- Add structured data where it genuinely applies.\n- Publish original, trustworthy content.\n\nNo one can guarantee a citation from an AI tool, but strong SEO fundamentals and clear answers improve your chances.",
+      "id": "p1"
+    },
+    {
+      "slug": "local-seo-google-business-profile",
+      "title": "Local SEO Checklist: Getting Your Google Business Profile Right",
+      "category": "Local SEO",
+      "icon": "building",
+      "date": "2026-12-12",
+      "excerpt": "For local businesses, a well-kept Google Business Profile is often the first thing a customer sees. Use this checklist to tidy yours.",
+      "status": "published",
+      "body": "If customers search for a business near them, your Google Business Profile (GMB) often appears before your website. A few careful details make a big difference.\n\n- Claim and verify your profile, then choose the most accurate primary category and add secondary ones that really apply.\n- Keep your name, address, phone number and opening hours identical to your website and other listings, and update them for holidays.\n- Add clear photos, list your services and share regular posts.\n- Reply politely to every review.\n\nFresh, accurate information builds trust with both customers and search engines.",
+      "id": "p2"
+    },
+    {
+      "slug": "seo-vs-paid-ads",
+      "title": "SEO vs Paid Ads: Where Should Your First Budget Go?",
+      "category": "Performance Marketing",
+      "icon": "wallet",
+      "date": "2026-12-09",
+      "excerpt": "Both can bring leads, but they work on different timelines. Here is how to decide which one fits your goals right now.",
+      "status": "published",
+      "body": "Paid ads can bring visitors within days, but the traffic stops when the budget stops. SEO usually takes longer to build, but the results can keep compounding.\n\nIf you need enquiries quickly or are testing a new offer, paid ads are a sensible start. If you want steady, lower-cost traffic over the long term, invest in SEO.\n\nMany businesses use both: ads for speed and SEO for lasting visibility. Whichever you choose, track the cost per lead so you can see what is actually working before you spend more.",
+      "id": "p3"
+    },
+    {
+      "slug": "social-media-reach-habits",
+      "title": "5 Content Habits That Help Your Social Media Reach Grow",
+      "category": "Social Media",
+      "icon": "heart",
+      "date": "2026-12-05",
+      "excerpt": "Growth on social platforms rarely comes from one viral post. These five habits are simple to keep up and easy to measure.",
+      "status": "published",
+      "body": "Steady habits usually beat one-off viral posts. Try these five:\n\n1. **Post consistently** on a schedule you can actually keep.\n2. **Lead with a strong first line** or opening frame.\n3. **Mix formats** such as reels, carousels and stories.\n4. **Reply to comments** quickly to start conversations.\n5. **Check your insights** every month and do more of what your audience responds to.\n\nKeep notes on what works so each month's content is a little better informed than the last.",
+      "id": "p4"
+    },
+    {
+      "slug": "read-google-analytics",
+      "title": "How to Read Your Google Analytics Report Without Getting Lost",
+      "category": "Analytics",
+      "icon": "chart",
+      "date": "2026-12-02",
+      "excerpt": "Analytics can feel overwhelming. Focus on a handful of reports and one question: what leads to enquiries?",
+      "status": "published",
+      "body": "Google Analytics holds a lot of data, but you only need a few views to make good decisions.\n\nStart with acquisition to see where visitors come from, then engagement to see which pages hold attention. Most important, set up **key events** (conversions) for actions such as form submissions, calls and WhatsApp clicks.\n\nCompare the current period with the previous one, look at one channel at a time, and always ask: which source and which page lead to enquiries? That answer tells you where to put your effort.",
+      "id": "p5"
+    },
+    {
+      "slug": "website-speed-rankings-leads",
+      "title": "Why Website Speed Matters for Rankings and Leads",
+      "category": "SEO",
+      "icon": "trend",
+      "date": "2026-11-28",
+      "excerpt": "A slow page loses visitors before they read a word. Core Web Vitals give you three measurable things to improve.",
+      "status": "published",
+      "body": "Visitors leave slow pages quickly, and page experience is one of many signals search engines consider.\n\nCore Web Vitals measure three things: how fast the main content loads (LCP), how quickly the page responds to taps and clicks (INP), and how stable the layout is while loading (CLS).\n\n## Easy wins\n\n- Compress and properly size images.\n- Lazy-load images below the fold.\n- Limit heavy scripts and fonts.\n- Use reliable hosting.\n\nTest with PageSpeed Insights and fix the biggest items first.",
+      "id": "p6"
+    },
+    {
+      "slug": "write-content-search-and-ai",
+      "title": "How to Write Content That Search Engines and AI Assistants Both Understand",
+      "category": "Content Writing",
+      "icon": "pen",
+      "date": "2026-11-24",
+      "excerpt": "Clear, well-structured writing helps readers first, and it also makes your pages easier for search engines and AI tools to use.",
+      "status": "published",
+      "body": "Write for the reader first; structure helps everyone else.\n\nAnswer the main question near the top, use descriptive headings, keep paragraphs short, and include examples or steps people can follow. Name your sources and show who wrote the page.\n\nReview important pages regularly and update anything that is out of date. Helpful, accurate and well-organised content is what both search engines and AI assistants prefer to surface.",
+      "id": "p7"
+    }
+  ]
+}
