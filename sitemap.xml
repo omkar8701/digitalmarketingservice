@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://example.com/</loc><lastmod>2026-12-16</lastmod><priority>1.0</priority></url>
-  <url><loc>https://example.com/blog.html</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
-  <url><loc>https://example.com/blog/aeo-geo-guide.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
-  <url><loc>https://example.com/blog/local-seo-google-business-profile.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
-  <url><loc>https://example.com/blog/seo-vs-paid-ads.html</loc><lastmod>2026-12-09</lastmod><priority>0.6</priority></url>
-  <url><loc>https://example.com/blog/social-media-reach-habits.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
-  <url><loc>https://example.com/blog/read-google-analytics.html</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://example.com/blog/website-speed-rankings-leads.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
-  <url><loc>https://example.com/blog/write-content-search-and-ai.html</loc><lastmod>2026-11-24</lastmod><priority>0.6</priority></url>
+  <url><loc>https://digitalmarketingservice-ten.vercel.app/</loc><lastmod>2026-12-23</lastmod><priority>1.0</priority></url>
+  <url><loc>https://digitalmarketingservice-ten.vercel.app/blog.html</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://digitalmarketingservice-ten.vercel.app/blog/is-seo-replaced-by-ai.html</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
+  <url><loc>https://digitalmarketingservice-ten.vercel.app/blog/top-10-sneakers-brands-in-india-2027.html</loc><lastmod>2026-12-17</lastmod><priority>0.6</priority></url>
+  <url><loc>https://digitalmarketingservice-ten.vercel.app/blog/aeo-geo-guide.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
+  <url><loc>https://digitalmarketingservice-ten.vercel.app/blog/local-seo-google-business-profile.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
+  <url><loc>https://digitalmarketingservice-ten.vercel.app/blog/seo-vs-paid-ads.html</loc><lastmod>2026-12-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://digitalmarketingservice-ten.vercel.app/blog/social-media-reach-habits.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://digitalmarketingservice-ten.vercel.app/blog/read-google-analytics.html</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://digitalmarketingservice-ten.vercel.app/blog/website-speed-rankings-leads.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://digitalmarketingservice-ten.vercel.app/blog/write-content-search-and-ai.html</loc><lastmod>2026-11-24</lastmod><priority>0.6</priority></url>
 </urlset>
